@@ -1,0 +1,52 @@
+[
+  {
+    "ai_name": "SwingAI",
+    "n_gates_passed": 1,
+    "total_gates": 6,
+    "verdict": "FAIL -- 즉시 ML 비활성화 필수",
+    "gates": {
+      "gate1_auc": {
+        "name": "Gate 1: AUC ≥0.70 (≥67% folds)",
+        "threshold": "≥0.70",
+        "value": 0.0,
+        "passed": false,
+        "detail": "0/0 folds 통과, 평균 AUC=0.0000"
+      },
+      "gate2_ic": {
+        "name": "Gate 2: IC ≥0.05 (Spearman)",
+        "threshold": "≥0.05",
+        "value": 0.0,
+        "passed": false,
+        "detail": "평균 IC=0.0000 (양의 상관 = 예측력 존재)"
+      },
+      "gate3_dsr": {
+        "name": "Gate 3: DSR ≥0.50",
+        "threshold": "≥0.50",
+        "value": 0.0,
+        "passed": false,
+        "detail": "AUC 기반 Sharpe proxy 평균/분산으로 계산"
+      },
+      "gate4_pbo": {
+        "name": "Gate 4: PBO ≤50%",
+        "threshold": "≤0.50",
+        "value": 1.0,
+        "passed": false,
+        "detail": "훈련AUC > 테스트AUC+0.1인 fold 비율 (과적합 지표)"
+      },
+      "gate5_feature": {
+        "name": "Gate 5: Max feature importance <0.60",
+        "threshold": "<0.60",
+        "value": 0.0821,
+        "passed": true,
+        "detail": "최대 피처='entry_consec_down' 집중도=8.2%"
+      },
+      "gate6_walkforward": {
+        "name": "Gate 6: Walk-Forward +EV ≥67%",
+        "threshold": "≥67% AND mean EV >0 AND windows ≥10",
+        "value": 0.2857,
+        "passed": false,
+        "detail": "+EV windows 8/28 (29%), 평균 EV=-0.957%"
+      }
+    }
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "ai_name": "StatisticalAI",
+    "model_date": "202604",
+    "new_auc": 0.8721,
+    "prev_auc": 0.7250821467688937,
+    "replaced": true,
+    "reason": "AUC 0.8721 > prev 0.7251 -- replaced",
+    "xgb_auc": 0.8582,
+    "lgbm_auc": 0.8861
+  },
+  {
+    "ai_name": "SwingAI",
+    "model_date": "202604",
+    "new_auc": 0.7901,
+    "prev_auc": 0.728395061728395,
+    "replaced": true,
+    "reason": "AUC 0.7901 > prev 0.7284 -- replaced",
+    "xgb_auc": 0.716,
+    "lgbm_auc": 0.8642
+  }
+]

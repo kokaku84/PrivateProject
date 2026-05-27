@@ -1,0 +1,12 @@
+[
+  {
+    "ai_name": "SwingAI",
+    "model_date": "202604",
+    "new_auc": 0.7514,
+    "prev_auc": 0.7606748466257669,
+    "replaced": false,
+    "reason": "AUC 0.7514 <= prev 0.7607 -- no improvement, keep existing",
+    "xgb_auc": 0.7522,
+    "lgbm_auc": 0.7506
+  }
+]

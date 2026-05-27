@@ -1,0 +1,16 @@
+pandas>=2.0.0
+numpy>=1.24.0
+pytest>=7.0
+requests>=2.31.0
+feedparser>=6.0.0
+vaderSentiment>=3.3.2
+yfinance>=0.2.36
+groq>=1.1.0
+python-dotenv>=1.0.0
+curl-cffi>=0.5.10
+Pillow>=9.0.0
+tenacity>=8.2.0
+
+# Optional — install for full FinBERT news scoring (~500 MB model download on first run)
+# pip install transformers>=4.35.0 torch>=2.0.0
+# If not installed, DualTrackSentimentEngine falls back to VADER for news scoring.

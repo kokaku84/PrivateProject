@@ -1,0 +1,86 @@
+[
+  {
+    "ai_name": "StatisticalAI",
+    "start_date": "2025-04-09",
+    "end_date": "2026-04-14",
+    "model_date": "202604",
+    "baseline": {
+      "label": "Baseline (Rule-Only)",
+      "n_trades": 1249,
+      "win_rate": 33.2,
+      "avg_pnl_pct": -0.2692,
+      "median_pnl_pct": -0.9472,
+      "total_pnl_pct": -336.17,
+      "mdd_pct": -743.42,
+      "sharpe": -3.431,
+      "avg_hold_days": 3.3
+    },
+    "ml_high": {
+      "label": "ML-High (ML 선호)",
+      "n_trades": 625,
+      "win_rate": 60.0,
+      "avg_pnl_pct": 1.4908,
+      "median_pnl_pct": 0.8923,
+      "total_pnl_pct": 931.72,
+      "mdd_pct": -50.33,
+      "sharpe": 5.446,
+      "avg_hold_days": 3.9
+    },
+    "ml_low": {
+      "label": "ML-Low  (ML 기피)",
+      "n_trades": 624,
+      "win_rate": 6.4,
+      "avg_pnl_pct": -2.0319,
+      "median_pnl_pct": -1.9265,
+      "total_pnl_pct": -1267.89,
+      "mdd_pct": -1293.26,
+      "sharpe": -13.945,
+      "avg_hold_days": 2.7
+    },
+    "ml_median_score": 45.74,
+    "improvement_wr": 26.8,
+    "improvement_pnl": 1.76
+  },
+  {
+    "ai_name": "SwingAI",
+    "start_date": "2025-04-09",
+    "end_date": "2026-04-14",
+    "model_date": "202604",
+    "baseline": {
+      "label": "Baseline (Rule-Only)",
+      "n_trades": 606,
+      "win_rate": 26.4,
+      "avg_pnl_pct": -1.0993,
+      "median_pnl_pct": -1.6278,
+      "total_pnl_pct": -666.15,
+      "mdd_pct": -734.61,
+      "sharpe": -4.336,
+      "avg_hold_days": 3.1
+    },
+    "ml_high": {
+      "label": "ML-High (ML 선호)",
+      "n_trades": 303,
+      "win_rate": 42.2,
+      "avg_pnl_pct": -0.024,
+      "median_pnl_pct": -0.9488,
+      "total_pnl_pct": -7.27,
+      "mdd_pct": -146.5,
+      "sharpe": 0.804,
+      "avg_hold_days": 4.0
+    },
+    "ml_low": {
+      "label": "ML-Low  (ML 기피)",
+      "n_trades": 303,
+      "win_rate": 10.6,
+      "avg_pnl_pct": -2.1745,
+      "median_pnl_pct": -2.1628,
+      "total_pnl_pct": -658.88,
+      "mdd_pct": -659.71,
+      "sharpe": -15.043,
+      "avg_hold_days": 2.2
+    },
+    "ml_median_score": 47.15,
+    "improvement_wr": 15.8,
+    "improvement_pnl": 1.0753
+  }
+]

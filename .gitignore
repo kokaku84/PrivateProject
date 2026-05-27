@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Environment files
+.env
+src/.env
+
+# Database & state
+*.db
+data/portfolio_persist.db
+
+# Snapshots (regeneratable via scripts/collect_backtest_data.py)
+data/snapshots/daily_bars/*
+data/snapshots/ohlcv/*
+data/snapshots/investor_flow/*
+data/snapshots/kr_sentiment/*
+data/snapshots/market_cap/*
+data/snapshots/naver_universe/*
+data/snapshots/shorting/*
+data/snapshots/us_sentiment/*
+data/snapshots/vix/*
+data/snapshots/weekly/*
+data/snapshots/fundamental/*
+data/snapshots/failures/*
+!data/snapshots/*/.gitkeep
+!data/snapshots/_shared/**
+
+# ML models (regeneratable)
+data/models/*.pkl
+data/models/challengers/*.pkl
+data/models_backup_*/
+
+# Caches & reports
+data/cache/
+data/reports/
+data/ml/
+
+# Logs & temp
+log/
+temp/
+*.log
+
+# Claude
+.claude/logs/
+.claude/scheduled_tasks.lock
